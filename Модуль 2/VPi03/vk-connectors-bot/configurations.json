@@ -1,0 +1,25 @@
+{
+  "base_configurations": [
+    {"code": "K1-S", "scheme": "K1", "variant": "S", "items": {"02285": 4, "02286": 4}},
+    {"code": "K1-C", "scheme": "K1", "variant": "C", "items": {"02286": 8}},
+    {"code": "K2-S", "scheme": "K2", "variant": "S", "items": {"02285": 6, "02286": 4, "02287": 2}},
+    {"code": "K2-C", "scheme": "K2", "variant": "C", "items": {"02286": 8, "02287": 4}},
+    {"code": "K2Q-S", "scheme": "K2Q", "variant": "S", "items": {"02285": 7, "02286": 6, "02288": 1}},
+    {"code": "K2Q-C", "scheme": "K2Q", "variant": "C", "items": {"02286": 12, "02288": 2}},
+    {"code": "K3-S", "scheme": "K3", "variant": "S", "items": {"02285": 8, "02286": 4, "02287": 4}},
+    {"code": "K3-C", "scheme": "K3", "variant": "C", "items": {"02286": 8, "02287": 8}},
+    {"code": "K3Q-S", "scheme": "K3Q", "variant": "S", "items": {"02285": 8, "02286": 5, "02287": 2, "02288": 1}},
+    {"code": "K3Q-C", "scheme": "K3Q", "variant": "C", "items": {"02286": 10, "02287": 4, "02288": 2}},
+    {"code": "K4-S", "scheme": "K4", "variant": "S", "items": {"02285": 10, "02286": 4, "02287": 6}},
+    {"code": "K4-C", "scheme": "K4", "variant": "C", "items": {"02286": 8, "02287": 12}},
+    {"code": "K4Q-S", "scheme": "K4Q", "variant": "S", "items": {"02285": 9, "02286": 4, "02287": 4, "02288": 1}},
+    {"code": "K4Q-C", "scheme": "K4Q", "variant": "C", "items": {"02286": 8, "02287": 8, "02288": 2}}
+  ],
+  "optional_modules": [
+    {"code": "T_JUNCTION", "sku": "02301", "quantity_rule": "1 штука на каждый Т-образный узел бруса 100×100 мм"},
+    {"code": "G_TIMBER_PIPE", "sku": "02394", "quantity_rule": "1 штука на каждый переход между брусом и трубой под 90°"},
+    {"code": "CROSSBAR_100", "sku": "02289", "quantity_rule": "1 штука на каждое примыкание поперечного бруса 100×100 мм"},
+    {"code": "CROSSBAR_50", "sku": "02290", "quantity_rule": "1 штука на каждое примыкание второстепенного элемента 50×100 мм"},
+    {"code": "RAFTER", "sku": "02291", "quantity_rule": "1 штука на каждую точку крепления стропила"}
+  ]
+}
