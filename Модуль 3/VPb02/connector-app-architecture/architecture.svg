@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="620" viewBox="0 0 1400 620" role="img" aria-labelledby="svg-title svg-desc">
+  <title id="svg-title">Архитектура приложения для подбора коннекторов</title>
+  <desc id="svg-desc">Полный цикл: пользователь отправляет фотографию и параметры во Frontend, Frontend передаёт запрос в Backend, Backend обращается к Database и получает товары, цены и правила, после чего возвращает расчёт во Frontend, а Frontend показывает клиенту схему и смету.</desc>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4b5563"/>
+    </marker>
+  </defs>
+
+  <rect width="1400" height="620" fill="#fbfcfe"/>
+
+  <text x="700" y="46" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="26" font-weight="700" fill="#1f2937">Архитектура конфигуратора коннекторов</text>
+  <text x="700" y="72" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="14" fill="#6b7280">Полный цикл: Пользователь → Frontend → Backend → Database → Backend → Frontend → Пользователь</text>
+
+  <!-- Направления-cycle: верхний ряд слева направо, нижний ряд справа налево -->
+  <g fill="none" stroke="#4b5563" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)">
+    <path d="M 95 170 L 95 140 L 360 140 L 360 180"/>
+    <path d="M 405 180 L 405 140 L 705 140 L 705 180"/>
+    <path d="M 750 180 L 750 140 L 1050 140 L 1050 180"/>
+    <path d="M 1050 420 L 1050 540 L 705 540 L 705 420"/>
+    <path d="M 660 420 L 660 540 L 360 540 L 360 420"/>
+    <path d="M 315 420 L 315 540 L 95 540 L 95 490"/>
+  </g>
+
+  <!-- Подписи стрелок -->
+  <g font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="600" fill="#374151">
+    <rect x="127" y="102" width="200" height="24" rx="12" fill="#fbfcfe"/>
+    <text x="227" y="119" text-anchor="middle">фотография и параметры</text>
+
+    <rect x="492" y="102" width="80" height="24" rx="12" fill="#fbfcfe"/>
+    <text x="532" y="119" text-anchor="middle">запрос</text>
+
+    <rect x="772" y="552" width="212" height="24" rx="12" fill="#fbfcfe"/>
+    <text x="878" y="569" text-anchor="middle">товары, цены и правила</text>
+
+    <rect x="477" y="552" width="70" height="24" rx="12" fill="#fbfcfe"/>
+    <text x="512" y="569" text-anchor="middle">расчёт</text>
+
+    <rect x="135" y="552" width="140" height="24" rx="12" fill="#fbfcfe"/>
+    <text x="205" y="569" text-anchor="middle">схема и смета</text>
+  </g>
+
+  <!-- Пользователь: начало цикла -->
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <rect x="30" y="170" width="130" height="80" rx="14" fill="#f0f2f5" stroke="#9aa4b2" stroke-width="2"/>
+    <circle cx="95" cy="194" r="10" fill="#9aa4b2"/>
+    <path d="M 79 218 C 79 207 84 202 95 202 C 106 202 111 207 111 218 Z" fill="#9aa4b2"/>
+    <text x="95" y="240" text-anchor="middle" font-size="14" font-weight="600" fill="#374151">Пользователь</text>
+  </g>
+
+  <!-- Пользователь: конец цикла -->
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <rect x="30" y="410" width="130" height="80" rx="14" fill="#f0f2f5" stroke="#9aa4b2" stroke-width="2"/>
+    <circle cx="95" cy="434" r="10" fill="#9aa4b2"/>
+    <path d="M 79 458 C 79 447 84 442 95 442 C 106 442 111 447 111 458 Z" fill="#9aa4b2"/>
+    <text x="95" y="480" text-anchor="middle" font-size="14" font-weight="600" fill="#374151">Пользователь</text>
+  </g>
+
+  <!-- Frontend -->
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <rect x="220" y="180" width="280" height="240" rx="16" fill="#e8f1fb" stroke="#6797c8" stroke-width="2"/>
+    <text x="360" y="222" text-anchor="middle" font-size="24" font-weight="700" fill="#214e78">Frontend</text>
+    <text x="360" y="246" text-anchor="middle" font-size="14" fill="#3d6c99">Клиент</text>
+    <line x1="240" y1="264" x2="480" y2="264" stroke="#6797c8" stroke-width="1" opacity="0.5"/>
+    <g fill="#6797c8">
+      <circle cx="240" cy="286" r="3"/><circle cx="240" cy="312" r="3"/><circle cx="240" cy="338" r="3"/><circle cx="240" cy="364" r="3"/>
+    </g>
+    <g font-size="14" fill="#253b52">
+      <text x="254" y="290">VK-бот или сайт</text>
+      <text x="254" y="316">Загрузка фотографии</text>
+      <text x="254" y="342">Ввод размеров</text>
+      <text x="254" y="368">Просмотр схемы и сметы</text>
+    </g>
+  </g>
+
+  <!-- Backend -->
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <rect x="565" y="180" width="280" height="240" rx="16" fill="#eaf5ec" stroke="#6aa77a" stroke-width="2"/>
+    <text x="705" y="222" text-anchor="middle" font-size="24" font-weight="700" fill="#27613a">Backend</text>
+    <text x="705" y="246" text-anchor="middle" font-size="14" fill="#3f7a52">Сервер</text>
+    <line x1="585" y1="264" x2="825" y2="264" stroke="#6aa77a" stroke-width="1" opacity="0.5"/>
+    <g fill="#6aa77a">
+      <circle cx="585" cy="286" r="3"/><circle cx="585" cy="312" r="3"/><circle cx="585" cy="338" r="3"/><circle cx="585" cy="364" r="3"/><circle cx="585" cy="390" r="3"/>
+    </g>
+    <g font-size="14" fill="#274c33">
+      <text x="599" y="290">Python-конфигуратор</text>
+      <text x="599" y="316">Проверка введённых данных</text>
+      <text x="599" y="342">Построение сетки каркаса</text>
+      <text x="599" y="368">Определение типов узлов</text>
+      <text x="599" y="394">Расчёт материалов и стоимости</text>
+    </g>
+  </g>
+
+  <!-- Database -->
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <rect x="910" y="180" width="280" height="240" rx="16" fill="#f6efe7" stroke="#c39b73" stroke-width="2"/>
+    <text x="1050" y="222" text-anchor="middle" font-size="24" font-weight="700" fill="#7a512f">Database</text>
+    <text x="1050" y="246" text-anchor="middle" font-size="14" fill="#96704e">База данных</text>
+    <line x1="930" y1="264" x2="1170" y2="264" stroke="#c39b73" stroke-width="1" opacity="0.5"/>
+    <g fill="#c39b73">
+      <circle cx="930" cy="286" r="3"/><circle cx="930" cy="312" r="3"/><circle cx="930" cy="338" r="3"/><circle cx="930" cy="364" r="3"/><circle cx="930" cy="390" r="3"/>
+    </g>
+    <g font-size="14" fill="#604731">
+      <text x="944" y="290">Каталог товаров</text>
+      <text x="944" y="316">Артикулы и цены</text>
+      <text x="944" y="342">Шаблоны конструкций</text>
+      <text x="944" y="368">Правила подбора</text>
+      <text x="944" y="394">Заявки клиентов</text>
+    </g>
+  </g>
+</svg>
